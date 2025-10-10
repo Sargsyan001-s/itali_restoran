@@ -1,0 +1,134 @@
+/* === Modern Minimalist Theme === */
+:root {
+  --primary: #DC2626;
+  --primary-light: #EF4444;
+  --primary-dark: #B91C1C;
+  --secondary: #D97706;
+  --secondary-light: #F59E0B;
+  --accent: #059669;
+  --cream: #FEF7ED;
+  --olive: #65A30D;
+  --text: #1F2937;
+  --text-light: #6B7280;
+  --bg: #FDFDFD;
+  --card-bg: #FFFFFF;
+  --border: #E5E7EB;
+  --shadow: rgba(0, 0, 0, 0.08);
+  --gradient: linear-gradient(135deg, #DC2626 0%, #EF4444 100%);
+}
+
+.dark-theme {
+  --primary: #F87171;
+  --primary-light: #FCA5A5;
+  --primary-dark: #DC2626;
+  --secondary: #FBBF24;
+  --secondary-light: #FCD34D;
+  --accent: #34D399;
+  --cream: #111827;
+  --olive: #84CC16;
+  --text: #F9FAFB;
+  --text-light: #D1D5DB;
+  --bg: #0F0F0F;
+  --card-bg: #1A1A1A;
+  --border: #374151;
+  --shadow: rgba(248, 113, 113, 0.15);
+  --gradient: linear-gradient(135deg, #F87171 0%, #FCA5A5 100%);
+}
+
+/* === Simplified Header === */
+.app-header {
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.9);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 3px var(--shadow);
+}
+
+.dark-theme .app-header {
+  background: rgba(26, 26, 26, 0.9);
+}
+
+.logo h1 {
+  font-weight: 300;
+  letter-spacing: -0.5px;
+  font-size: 1.8rem;
+}
+
+.logo-icon {
+  background: transparent;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+}
+
+.main-nav a {
+  background: transparent;
+  border: none;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0;
+  padding: 0.6rem 1.2rem;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  background: var(--primary);
+  color: white;
+  transform: none;
+  box-shadow: none;
+}
+
+/* === Clean Cards === */
+.menu-item-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px var(--shadow);
+  backdrop-filter: none;
+}
+
+.menu-item-card::before {
+  display: none;
+}
+
+.menu-item-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px var(--shadow);
+}
+
+.menu-item-content {
+  padding: 1.5rem;
+}
+
+.menu-item-name {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.menu-item-name::after {
+  display: none;
+}
+
+.menu-item-price {
+  font-size: 1.5rem;
+  color: var(--primary);
+}
+
+/* === Simplified Buttons === */
+button {
+  border-radius: 8px;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.add-to-cart-btn {
+  border-radius: 8px;
+  background: var(--primary);
+}
+
+.add-to-cart-btn::before {
+  display: none;
+}
+
+.theme-toggle-btn {
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+}
